@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Clone Storage Data",
+  "author": "Hiep Hoang",
+  "version": "1.0.0",
+  "description": "Clone all storage data (cookies & localStorage) from source to target.",
+  "permissions": ["cookies", "storage", "scripting", "tabs", "activeTab"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content_script.js"]
+    }
+  ],
+  "icons": {
+    "16": "icons/cookies-jar.png",
+    "32": "icons/cookies-jar.png",
+    "48": "icons/cookies-jar.png",
+    "128": "icons/cookies-jar.png"
+  }
+}

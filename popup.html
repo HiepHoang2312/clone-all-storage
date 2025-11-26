@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Cookie & LocalStorage Copier</title>
+    <style>
+      body { font-family: Arial; padding: 16px; min-width: 350px; }
+      label { display: block; margin-top: 12px; font-weight: bold; }
+      input {
+        width: 100%;
+        padding: 8px;
+        font-size: 14px;
+        box-sizing: border-box;
+        margin-bottom: 12px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      button {
+        margin-top: 16px;
+        width: 100%;
+        padding: 10px;
+        font-size: 15px;
+        background: #1976d2;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      button:hover {
+        background: #1565c0;
+      }
+    </style>
+  </head>
+  <body>
+    <label for="sourceInput">Source</label>
+    <input id="sourceInput" type="text" value="">
+    <label for="targetInput">Target</label>
+    <input id="targetInput" type="text" value="">
+    <button id="cloneBtn">Clone Auth</button>
+    <div id="errorMsg" style="color: #d32f2f; margin-top: 12px; min-height: 20px;"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
